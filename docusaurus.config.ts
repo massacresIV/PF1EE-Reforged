@@ -19,13 +19,13 @@ const config: Config = {
 
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/PF1EE/',
+  baseUrl: '/PF1EE-Reforged/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
   organizationName: 'massacresIV', // Usually your GitHub org/user name.
   trailingSlash: false,
-  projectName: 'PF1EE', // Usually your repo name.
+  projectName: 'PF1EE-Reforged', // Usually your repo name.
   deploymentBranch: "gh-pages",
 
   onBrokenLinks: 'throw',
@@ -48,7 +48,7 @@ const config: Config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/massacresIV/PF1EE/tree/main',
+            'https://github.com/massacresIV/PF1EE-Reforged/tree/main',
         },
         blog: {
           showReadingTime: true,
@@ -59,7 +59,7 @@ const config: Config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/massacresIV/PF1EE/tree/main',
+            'https://github.com/massacresIV/PF1EE-Reforged/tree/main',
           // Useful options to enforce blogging best practices
           onInlineTags: 'warn',
           onInlineAuthors: 'warn',
@@ -76,7 +76,7 @@ const config: Config = {
     // Replace with your project's social card
     image: 'img/docusaurus-social-card.jpg',
     navbar: {
-      title: 'PF1EE - System Reference Document',
+      title: 'PF1EE Reforged - System Reference Document',
       logo: {
         alt: 'My Site Logo',
         src: 'img/icons/pathfinder.png',
@@ -90,7 +90,7 @@ const config: Config = {
         },
         {to: '/blog', label: 'Blog', position: 'left'},
         {
-          href: 'https://github.com/massacresIV/PF1EE',
+          href: 'https://github.com/massacresIV/PF1EE-Reforged',
           label: 'GitHub',
           position: 'right',
         },
@@ -134,7 +134,7 @@ const config: Config = {
             },
             {
               label: 'GitHub',
-              href: 'https://github.com/massacresIV/PF1EE',
+              href: 'https://github.com/massacresIV/PF1EE-Reforged',
             },
             {
               label: 'Legal & OGL',
