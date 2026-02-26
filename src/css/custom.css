@@ -1,0 +1,212 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* You can override the default Infima variables here. */
+
+/* @import url('https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@500&display=swap');
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Alegreya SC", serif;
+  font-weight: 500;
+  font-style: normal;
+} */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Merriweather&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Uncial+Antiqua&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Pirata+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap');
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+  font-style: normal;
+  color: var(--ifm-color-primary-darkest);
+}
+
+/* Targeting h2 headers in the markdown content */
+.markdown h2 {
+  background-color: var(--ifm-table-stripe-background);
+  padding: 3px;
+}
+
+.capstone-header {
+  font-family: 'Pirata One', cursive;
+  font-weight: 400;
+  letter-spacing: 1px;
+  font-size: 4rem;
+  font-style: normal;
+}
+
+
+body, p, li, blockquote {
+  font-family: 'Merriweather', serif;
+  color: var(--ifm-text-color);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+html {
+  background-color: var(--ifm-background-color);
+  background-image: var(--background-texture);
+  background-repeat: repeat;
+  background-size: 600px; /* or whatever works best */
+  background-blend-mode: multiply;
+}
+
+:root {
+  --ifm-color-primary: #234922;
+  --ifm-color-primary-dark: #1f421f;
+  --ifm-color-primary-darker: #1e3e1d;
+  --ifm-color-primary-darkest: #183318;
+  --ifm-color-primary-light: #275025;
+  --ifm-color-primary-lighter: #285427;
+  --ifm-color-primary-lightest: #2d5f2c;
+  --ifm-background-color: #f3e9d6;
+  --background-texture: url('/img/textures/light-parchment.png');
+  --ifm-card-background-color: #e9e1d3;
+  --ifm-text-color: #2E2E2E; 
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #b0ddc6;
+  --ifm-color-primary-dark: #94d1b2;
+  --ifm-color-primary-darker: #86cba8;
+  --ifm-color-primary-darkest: #5db98a;
+  --ifm-color-primary-light: #cce9da;
+  --ifm-color-primary-lighter: #daefe4;
+  --ifm-color-primary-lightest: #ffffff;
+  --ifm-background-color: #1e1b18;
+  --background-texture: url('/img/textures/dark-parchment.png');
+  --ifm-card-background-color: #2A2622;
+  --ifm-text-color: #E5E1D8;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+.classTable {
+  width: 100%;           /* Make table take full width of its container */
+  max-width: 900px;      /* Limit max width to keep it readable on large screens */
+  font-size: 14px;
+  text-align: center;
+  --ifm-table-cell-padding: 0.15rem;
+  margin-left: 0;        /* Align left */
+  margin-right: auto;    /* Prevent centering, keep left */
+  table-layout: fixed;   /* Fix column widths to improve layout consistency */
+}
+
+/* Optional: Left-align the 'Special' column as before */
+.classTable th:nth-child(6),
+.classTable td:nth-child(6) {
+  text-align: left;
+  padding-left: 0.5rem;
+}
+
+/* Optional: Make columns width more consistent */
+/* You can assign widths to specific columns for control */
+.classTable th,
+.classTable td {
+  overflow-wrap: break-word; /* Wrap long words if needed */
+}
+
+.classTable td.dash-cell {
+  text-align: center;
+}
+
+.capstoneRow {
+  background-color: var(--ifm-card-background-color);
+  font-weight: bold;
+  text-align: center;
+  color: var(--ifm-color-primary);
+}
+
+.generalTable {
+  font-size: 13px;
+  text-align: center;
+  width: 100%;
+  table-layout: fixed; /* Enables colgroup widths */
+  border-collapse: collapse;
+  margin: 1rem 0;
+}
+
+.generalTable th,
+.generalTable td {
+  padding: 0.15rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: normal !important; /* ensure wrapping in the actual cells */
+  text-align: center;
+}
+
+.footnote-row td {
+  text-align: left;
+  font-size: 0.95em;
+  font-style: italic;
+  color: #666;
+  padding-top: 0.5em;
+  border-top: 1px solid #ccc;
+}
+
+.footnote-free {
+  text-align: left;
+  font-size: 0.75em;
+  font-style: italic;
+  color: #666;
+  margin-top: 0; /* small top margin only */
+  padding-top: 0; /* remove padding */
+  margin-bottom: 0;
+}
+
+.tag {
+  display: inline-block;
+  background-color: var(--ifm-color-primary-light);
+  color: #fff;
+  border-radius: 4px;
+  padding: 0.1em 0.4em;
+  font-size: 0.8em;
+  margin-left: 0.25em;
+  cursor: help;
+  white-space: nowrap;
+  transition: background-color 0.3s;
+  text-transform: none;
+}
+
+.tag:hover {
+  background-color: var(--ifm-color-primary);
+}
+
+.artworkFigure {
+  float: right;
+  margin-left: 1rem;
+  background-color: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0.25rem;
+  box-sizing: border-box;
+  text-align: center;
+  max-width: 350px; /* Optional */
+}
+
+.artworkCaption {
+  font-size: 0.8rem;
+  font-style: italic;
+  color: #888;
+  margin-top: 0.25rem;
+}
+
+.manualArtSize {
+  max-height: 1000px !important;
+  width: auto !important;
+  display: block;
+  margin: 0 auto;
+}
+
+
+
