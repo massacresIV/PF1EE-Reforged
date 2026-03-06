@@ -5,6 +5,7 @@ hide_table_of_contents: true
 import React from "react";
 import FeatTable from "@site/src/components/FeatTable";
 import { combatFeats } from "@site/src/data/feats/combat-feats";
+import { utilityFeats } from "@site/src/data/feats/utility-feats";
 import { generalFeats } from "@site/src/data/feats/general-feats";
 import { skillFeats } from "@site/src/data/feats/skill-feats";
 import { itemcreationFeats } from "@site/src/data/feats/item-creation-feats";
@@ -13,5 +14,5 @@ import { skinwalkerFeats } from "@site/src/data/racial-feats/skinwalker-feats";
 
 # Feats
 
-<FeatTable feats={[...combatFeats, ...generalFeats, ...skillFeats, ...itemcreationFeats, ...humanFeats, ...skinwalkerFeats]} />
+<FeatTable feats={[...combatFeats, ...utilityFeats, ...generalFeats, ...skillFeats, ...itemcreationFeats, ...humanFeats, ...skinwalkerFeats]} />
 

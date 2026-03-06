@@ -99,16 +99,11 @@ You can spend any number of stamina points to increase the duration of this feat
     id: "armor-focus",
     name: "Armor Focus",
     categories: ["Combat Feats"],
-    prerequisites: "Base attack bonus +1, proficiency with selected armor type.",
-    changes: "Now applies to all armors of a particular type, rather than a single armor.",
+    changes: "Marged with Improved Armor Focus. Scales with BAB. Removed Armor",
     markdownContent: `# Armor Focus
 *Your familiarity with a specific type of armor increases the amount of protection you receive from it.*
 
-**Prerequisites:** Base attack bonus +1, proficiency with selected armor type.
-
-**Benefit:** Select one type of armor, such as light, medium, or heavy. The AC bonus granted by the selected armor type increases by 1.
-
-**Special:** You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a new type of armor. The Armor Focus feat counts as the armor training class feature for the purpose of armor mastery feat prerequisites and determines what types of armor you can use with armor mastery feats.`
+**Benefit:** You increase the armor bonus to AC of any armor you are wearing by +1. When your base attack bonus reaches +8, you lower the armor check penalty of any armor you wear by 1. For every 8 points of base attack bonus you gain thereafter, you reduce the armor check penalty of your worn armor by a further 1 (this cannot reduce your armor check penalty below 0).`
 },
 {
     id: "barroom-brawler",
@@ -868,18 +863,6 @@ When making an attack of opportunity, you can spend 5 stamina points to also mak
 **Prerequisites:** Dex 17, Precise Shot, Rapid Shot, base attack bonus +6.
 
 **Benefit:** When making a full-attack action with a bow, crossbow, or sling, your first attack fires two projectiles. If the attack hits, both arrows, bolts, or bullets hit. Apply precision-based damage (such as sneak attack) and critical hit damage only once for this attack. Strength bonuses apply to each projectile, as do other damage bonuses, such as a ranger’s favored enemy bonus. Damage reduction and resistances apply separately to each arrow, bolt, or bullet.`
-},
-{
-  id: "martial-weapon-proficiency",
-  name: "Martial Weapon Proficiency",
-  categories: ["Combat Feats"],
-  changes: "Now grants proficiency with all martial weapons, not just a single weapon.",
-  markdownContent: `# Martial Weapon Proficiency
-*You are trained in the use of martial weapons.*
-
-**Benefit:** You make attack rolls with all martial weapons without the non-proficient penalty.
-
-**Normal:** When using a weapon with which you are not proficient, you take a –4 penalty on attack rolls.`,
 },
 {
     id: "medusas-wrath",

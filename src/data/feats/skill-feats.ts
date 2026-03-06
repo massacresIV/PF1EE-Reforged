@@ -20,6 +20,18 @@ export const skillFeats = [
 **Benefit:** You get a +1 bonus on Perception and Sense Motive skill checks. If you have 10 or more ranks in one of these skills, the bonus increases to +2 for that skill.`,    
     },
     {
+        id: "altitude-affinity",
+        name: "Altitude Affinity",
+        categories: ["Skill Feats"],
+        prerequisites: "Endurance.",
+        markdownContent: `# Altitude Affinity
+*You have hardened your body against the grueling rigors of surviving at high altitudes.*
+
+**Prerequisites:** Endurance.
+
+**Benefit:** You are automatically acclimated at high altitudes. In addition, you gain a +2 competence bonus on all Survival checks made at altitudes of 5,000 feet or higher.`,    
+    },
+    {
         id: "animal-affinity",
         name: "Animal Affinity",
         categories: ["Skill Feats"],
@@ -132,6 +144,15 @@ export const skillFeats = [
 **Benefit:** You gain a +2 bonus on all Bluff checks made to fool someone or pass secret messages (but not to feint in combat), and a +2 bonus on all Will saves against attempts to scry upon you or read your mind.`,
     },
     {
+    id: "celestial-guidance",
+    name: "Celestial Guidance",
+    categories: ["Skill Feats"],
+    markdownContent: `# Celestial Guidance
+*You can use the movements of the sun, moon, stars, and planets to navigate and acquire eldritch knowledge about the fundamental nature of reality.*
+
+**Benefit:** You gain a +2 bonus on Knowledge (geography) skill checks to learn about the stars or planets. At night, as long as the sky is clear and you can see the stars, you cannot get lost. Once per night when the stars are visible, you can reroll a Knowledge check you failed earlier in the day. When you do so, you can choose to roll the appropriate Knowledge skill check again or you can instead use your Knowledge (geography) skill to gain the same information.`,
+    },
+    {
     id: "childlike",
     name: "Childlike",
     categories: ["Skill Feats"],
@@ -154,6 +175,18 @@ export const skillFeats = [
 **Prerequisites:** Street Smarts.
 
 **Benefit:** You do not treat crowds as difficult terrain. You also gain a +2 bonus on Acrobatics checks to move along rooftops and on slippery sections of city streets and sewers.`,
+    },
+    {
+    id: "cold-celerity",
+    name: "Cold Celerity",
+    categories: ["Skill Feats"],
+    prerequisites: "Endurance",
+    markdownContent: `# Cold Celerity
+*You are a child of the frozen north, and you draw strength from the biting cold and unforgiving conditions.*
+
+**Prerequisites:** Endurance.
+
+**Benefit:** When you are in conditions of severe cold (below 0° F), you gain a +2 bonus on initiative checks and a +1 bonus on attack rolls. In addition, you gain the bonus on attack rolls for 1 round after any round in which you take cold damage.`,
     },
     {
     id: "corsair",
