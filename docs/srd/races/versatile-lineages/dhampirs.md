@@ -44,5 +44,3 @@ Grave-Touched are dhampirs—creatures born of mortal blood and undead sin. Caug
 
 ## Dhampir Racial Traits
 At 1st level, you gain one racial trait, and you gain an additional racial trait every 4 levels thereafter (at 5th, 9th, 13th, and 17th levels). As a Dhampir, you may select from the racial traits available to your base race, as well as those listed below.
-
-<!-- <RacialTraitTable traits={[...dhampirRacialTraits]} /> -->

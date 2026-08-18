@@ -66,5 +66,3 @@ Rock Gnomes gain the following racial traits;
 
 ## Gnome Racial Traits
 At 1st level, you gain two racial trait. As a Gnome, you select from among the following racial traits.
-
-<!-- <RacialTraitTable traits={[...gnomeRacialTraits]} /> -->
