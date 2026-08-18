@@ -1,1 +1,0 @@
-"use strict";(globalThis.webpackChunkpf_1_ee=globalThis.webpackChunkpf_1_ee||[]).push([[1903],{1912(e){e.exports=JSON.parse('{"blogBasePath":"/PF1EE-Reforged/blog","blogTitle":"Blog","authorsListPath":"/PF1EE-Reforged/blog/authors"}')}}]);

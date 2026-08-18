@@ -1,1 +1,0 @@
-"use strict";(globalThis.webpackChunkpf_1_ee=globalThis.webpackChunkpf_1_ee||[]).push([[4376],{4623(e){e.exports=JSON.parse('{"metadata":{"permalink":"/PF1EE-Reforged/blog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":4,"blogDescription":"Blog","blogTitle":"Blog"}}')}}]);

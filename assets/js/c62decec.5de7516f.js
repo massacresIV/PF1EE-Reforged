@@ -1,1 +1,0 @@
-"use strict";(globalThis.webpackChunkpf_1_ee=globalThis.webpackChunkpf_1_ee||[]).push([[4462],{2389(e){e.exports=JSON.parse('{"categoryGeneratedIndex":{"title":"SRD","slug":"/category/srd","permalink":"/PF1EE-Reforged/docs/category/srd","sidebar":"srdSidebar","navigation":{"next":{"title":"Common","permalink":"/PF1EE-Reforged/docs/srd/races/common/"}}}}')}}]);
