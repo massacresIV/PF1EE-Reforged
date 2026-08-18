@@ -136,7 +136,7 @@ Reduced maximum extracts per day by 1 at each level. Extracts learned per level 
 :::
 
 ## Trapfinding (Ex)
-At 1st level, an Investigator gains [Trapfinding](/docs/srd/feats/skill-feats/trapfinding) as a bonus feat, even if she does not meet the prerequisites. If the Investigator e already has Trapfinding, he instead gains a skill feat for which he meets the prerequisites.
+At 1st level, an Investigator gains Trapfinding as a bonus feat, even if she does not meet the prerequisites. If the Investigator e already has Trapfinding, he instead gains a skill feat for which he meets the prerequisites.
 
 :::info[Changes]
 Trapfinding changed into a skill feat. Feat redundancy added.
