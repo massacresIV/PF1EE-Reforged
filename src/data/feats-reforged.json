@@ -2953,12 +2953,12 @@
     "summary": "You can make additional attacks of opportunity.",
     "goal": "",
     "completionBenefit": "",
-    "benefit": "You may make a number of additional attacks of opportunity per round equal to your Dexterity bonus. With this feat, you may also make attacks of opportunity while flat-footed.",
+    "benefit": "You may make a number of additional attacks of opportunity per round equal to your Strength or Dexterity modifier, whichever is higher. With this feat, you may also make attacks of opportunity while flat-footed.",
     "normal": "A character without this feat can make only one attack of opportunity per round and can't make attacks of opportunity while flat-footed.",
     "special": "The Combat Reflexes feat does not allow a rogue to use her opportunist ability more than once per round.",
     "combatTrick": "",
     "tables": [],
-    "changes": "",
+    "changes": "Can now use either Strength or Dexterity modifier when determining the number of additional attacks of opportunity granted.",
     "source": "PFRPG Core"
   },
   {
@@ -4186,28 +4186,6 @@
     "source": "PFRPG Core"
   },
   {
-    "id": "stand-still",
-    "name": "Stand Still",
-    "category": "Combat Feats",
-    "featTypes": [
-      "Martial"
-    ],
-    "prerequisites": "Combat Reflexes.",
-    "prerequisiteFeats": [
-      "combat-reflexes"
-    ],
-    "summary": "You can stop foes that try to move past you.",
-    "goal": "",
-    "completionBenefit": "",
-    "benefit": "When a foe provokes an attack of opportunity due to moving through your adjacent squares, you can make a combat maneuver check as your attack of opportunity. If successful, the enemy cannot move for the rest of his turn. An enemy can still take the rest of his action, but cannot move. This feat also applies to any creature that attempts to move from a square that is adjacent to you if such movement provokes an attack of opportunity.",
-    "normal": "",
-    "special": "",
-    "combatTrick": "",
-    "tables": [],
-    "changes": "",
-    "source": "PFRPG Core"
-  },
-  {
     "id": "step-up",
     "name": "Step Up",
     "category": "Combat Feats",
@@ -4329,9 +4307,7 @@
     "normal": "",
     "special": "",
     "combatTrick": "",
-    "tables": [
-      "<table class=\"classTable\">\r\n<thead>\r\n    <tr><b>Two-Weapon Fighting Penalties</b></tr>\r\n    <tr>\r\n        <th align=\"left\"><b>Circumstances</b></th>\r\n        <th><b>Primary Hand</b></th>\r\n        <th><b>Off-Hand</b></th>\r\n    </tr>\r\n</thead>\r\n<tbody>\r\n    <tr><td align=\"left\">Normal Penalties</td><td>-6</td><td>-10</td></tr>\r\n    <tr><td align=\"left\">Off-Hand is a Light Weapon</td><td>-4</td><td>-8</td></tr>\r\n    <tr><td align=\"left\">Two-Weapon Fighting Feat</td><td>-4</td><td>-4</td></tr>\r\n    <tr><td align=\"left\">Off-Hand is a Light Weapon and Two-Weapon Fighting Feat</td><td>-2</td><td>-2</td></tr>\r\n</tbody>\r\n</table>"
-    ],
+    "tables": [],
     "changes": "Now requires either Strength or Dexterity.",
     "source": "PFRPG Core"
   },
@@ -4351,7 +4327,9 @@
     "normal": "If you wield a second weapon in your off hand, you can get one extra attack per round with that weapon. When fighting in this way you suffer a -6 penalty with your regular attack or attacks with your primary hand and a -10 penalty to the attack with your off hand. If your offhand weapon is light, the penalties are reduced by 2 each. An unarmed strike is always considered light.",
     "special": "",
     "combatTrick": "",
-    "tables": [],
+    "tables": [
+      "<table class=\"classTable\">\r\n<thead>\r\n    <tr><b>Two-Weapon Fighting Penalties</b></tr>\r\n    <tr>\r\n        <th align=\"left\"><b>Circumstances</b></th>\r\n        <th><b>Primary Hand</b></th>\r\n        <th><b>Off-Hand</b></th>\r\n    </tr>\r\n</thead>\r\n<tbody>\r\n    <tr><td align=\"left\">Normal Penalties</td><td>-6</td><td>-10</td></tr>\r\n    <tr><td align=\"left\">Off-Hand is a Light Weapon</td><td>-4</td><td>-8</td></tr>\r\n    <tr><td align=\"left\">Two-Weapon Fighting Feat</td><td>-4</td><td>-4</td></tr>\r\n    <tr><td align=\"left\">Off-Hand is a Light Weapon and Two-Weapon Fighting Feat</td><td>-2</td><td>-2</td></tr>\r\n</tbody>\r\n</table>"
+    ],
     "changes": "Now requires either Strength or Dexterity.",
     "source": "PFRPG Core"
   },
@@ -4587,12 +4565,12 @@
     "summary": "Your swift strikes ward off enemies attacking nearby allies.",
     "goal": "",
     "completionBenefit": "",
-    "benefit": "When an adjacent ally is attacked, you may use an attack of opportunity to attempt the aid another action to improve your ally's AC. You may not use the aid another action to improve your ally's attack roll with this attack.",
+    "benefit": "When an ally within your threatened area makes an attack, is targeted by an attack, or attempts a saving throw, you may use an attack of opportunity to move to put that ally within your natural reach and to attempt the aid another action to improve your ally’s attack roll, AC, or saving throw as appropriate.",
     "normal": "Aid another is a standard action.",
     "special": "",
     "combatTrick": "",
     "tables": [],
-    "changes": "",
+    "changes": "Expanded the feat's range from adjacent allies to allies within your threatened area and expanded its aid another benefits to include attack rolls and saving throws.",
     "source": "Advanced Player's Guide"
   },
   {
@@ -4670,19 +4648,19 @@
     "featTypes": [
       "Martial"
     ],
-    "prerequisites": "Combat Reflexes, base attack bonus +5.",
+    "prerequisites": "Combat Reflexes.",
     "prerequisiteFeats": [
       "combat-reflexes"
     ],
     "summary": "You range across the battlefield, dealing with threats wherever they arise.",
     "goal": "",
     "completionBenefit": "",
-    "benefit": "As a full-round action, you may set up a combat patrol, increasing your threatened area by 5 feet for every 5 points of your base attack bonus. Until the beginning of your next turn, you may make attacks of opportunity against any opponent in this threatened area that provokes attacks of opportunity. You may move as part of these attacks, provided your total movement before your next turn does not exceed your speed. Any movement you make provokes attacks of opportunity as normal.",
+    "benefit": "As a full-round action, you may increase your threatened area by 5ft, plus an additional 5 ft. for every 4 points of base attack bonus you possess. This increased threatened area is applied after the effects of the reach weapon special feature. Until the beginning of your next turn, you may make attacks of opportunity against any opponent in this threatened area that provokes attacks of opportunity. You may move to bring the creature that provokes the attack of opportunity within your reach as part of these attacks, provided your total movement before your next turn does not exceed your base speed. Any movement you make provokes attacks of opportunity as normal.",
     "normal": "",
     "special": "",
     "combatTrick": "",
     "tables": [],
-    "changes": "Adjusted prerequisites for Elephant in the Room.",
+    "changes": "Adjusted prerequisites for Elephant in the Room. Removed BAB prerequisite. Added an initial 5 ft and increased scaling threatened range scaling from every 5 BAB to every 4 BAB.",
     "source": "Advanced Player's Guide"
   },
   {
@@ -5048,6 +5026,28 @@
     "combatTrick": "",
     "tables": [],
     "changes": "Adjusted prerequisites for Elephant in the Room.",
+    "source": "Advanced Player's Guide"
+  },
+  {
+    "id": "greater-hamstring",
+    "name": "Greater Hamstring",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Martial"
+    ],
+    "prerequisites": "Str 13, Powerful Maneuvers, base attack bonus +6.",
+    "prerequisiteFeats": [
+      "powerful-maneuvers"
+    ],
+    "summary": "You can stop enemies in their tracks.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "You receive a +2 bonus on checks made to hamstring a foe. This bonus stacks with the bonus granted by Powerful Maneuvers. When you successfully hamstring an opponent using an attack of opportunity, that opponent cannot move for the rest of his turn.",
+    "normal": "Creatures hamstrung only become entangled.",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "Elephant in the Room. Stand Still removed due to redundancy.",
     "source": "Advanced Player's Guide"
   },
   {
@@ -9170,20 +9170,20 @@
     "featTypes": [
       "Martial"
     ],
-    "prerequisites": "Worshiper of Irori, Combat Reflexes, Stand Still.",
+    "prerequisites": "Combat Reflexes, Greater Hamstring.",
     "prerequisiteFeats": [
       "combat-reflexes",
-      "stand-still"
+      "greater-hamstring"
     ],
     "summary": "You can draw on your excellent balance to trip or disarm opponents when they try to disengage.",
     "goal": "",
     "completionBenefit": "",
-    "benefit": "If you use the Stand Still feat to prevent an opponent from moving, you may make a disarm or trip combat maneuver against the target as an immediate action.",
+    "benefit": "If you use the Greater Hamstring feat to prevent an opponent from moving, you may make a disarm or trip combat maneuver against the target as an immediate action.",
     "normal": "",
     "special": "",
     "combatTrick": "",
     "tables": [],
-    "changes": "",
+    "changes": "Removed deity restriction.",
     "source": "Faiths Of Balance"
   },
   {
@@ -10479,17 +10479,17 @@
     "featTypes": [
       "Martial"
     ],
-    "prerequisites": "Con 18, drunken ki class feature.",
+    "prerequisites": "",
     "prerequisiteFeats": [],
-    "summary": "You swiftly guzzle spirits to draw forth ki.",
+    "summary": "You have mastered the art of swiftly consuming potions and other liquids.",
     "goal": "",
     "completionBenefit": "",
-    "benefit": "Drinking strong alcohol to gain temporary ki, takes a swift action rather than a standard action.",
-    "normal": "",
+    "benefit": "You can retrieve and drink a potion, elixir, alcoholic beverage, or other liquid that is readily accessible, such as from a bandolier or an adjacent table, as part of a single move action. If you have an ability that allows you to drink such a liquid as a swift action, you can retrieve and drink it as part of that same swift action.",
+    "normal": "Retrieving a potion, elixir, alcoholic beverage, or other liquid from a readily accessible container, such as a bandolier, is a move action. Retrieving one from a backpack or similarly inaccessible container is a full-round action. Drinking it is a separate standard action.",
     "special": "",
     "combatTrick": "",
     "tables": [],
-    "changes": "",
+    "changes": "Lowered Con prerequisite to 16 and removed Drunken Ki prerequisite.",
     "source": "Advanced Player's Guide"
   },
   {
@@ -13785,6 +13785,1144 @@
     "tables": [],
     "changes": "Adjusted language for class changes.",
     "source": "Ultimate Magic"
+  },
+  {
+    "id": "allied-spellcaster",
+    "name": "Allied Spellcaster",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Caster level 1st.",
+    "prerequisiteFeats": [],
+    "summary": "With the aid of an ally, you are skilled at piercing the protections of other creatures with your spells.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "Whenever you are adjacent to an ally who also has this feat, you receive a +2 competence bonus on level checks made to overcome spell resistance. If your ally has the same spell prepared (or known with a slot available if they are spontaneous spellcasters), this bonus increases to +4 and you receive a +1 bonus to the caster level for all leveldependent variables, such as duration, range, and effect.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Advanced Player's Guide"
+  },
+  {
+    "id": "coordinated-defense",
+    "name": "Coordinated Defense",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "",
+    "prerequisiteFeats": [],
+    "summary": "You are adept at working with allies to avoid being tripped, grappled, and subjected to other maneuvers.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "Whenever you are adjacent to an ally who also has this feat, you receive a +2 competence bonus to your Combat Maneuver Defense. This bonus increases to +4 if the creature attempting the maneuver is larger than both you and your ally.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Advanced Player's Guide"
+  },
+  {
+    "id": "coordinated-maneuvers",
+    "name": "Coordinated Maneuvers",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "",
+    "prerequisiteFeats": [],
+    "summary": "You are skilled at working with your allies to perform dangerous combat maneuvers.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "Whenever you are adjacent to an ally who also has this feat, you receive a +2 competence bonus on all combat maneuver checks. This bonus increases to +4 when attempting to break free from a grapple.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Advanced Player's Guide"
+  },
+  {
+    "id": "duck-and-cover",
+    "name": "Duck and Cover",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "",
+    "prerequisiteFeats": [],
+    "summary": "Your allies assist you in avoiding certain attacks.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "Whenever you are adjacent to an ally who also has this feat, and both of you are required to make a Ref lex saving throw against a spell or effect, you may take the result of your die roll or that of your ally (your modifiers still apply to the roll, regardless of which result you take). If you take your ally's result, you are knocked prone (or staggered on your next turn, if you are already prone or cannot be knocked prone). In addition, you receive a +2 cover bonus to your AC against ranged attacks as long as your ally is wielding a shield.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Advanced Player's Guide"
+  },
+  {
+    "id": "lookout",
+    "name": "Lookout",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "",
+    "prerequisiteFeats": [],
+    "summary": "Your allies help you avoid being surprised.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "Whenever you are adjacent to an ally who also has this feat, you may act in the surprise round as long as your ally would normally be able to act in the surprise round. If you would normally be denied the ability to act in the surprise round, your initiative is equal to your initiative roll or the roll of your ally -1, whichever is lower. If both you and your ally would be able to act in the surprise round without the aid of this feat, you may take both a standard and a move action (or a full-round action) during the surprise round.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Advanced Player's Guide"
+  },
+  {
+    "id": "outflank",
+    "name": "Outflank",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Base attack bonus +4.",
+    "prerequisiteFeats": [],
+    "summary": "You look for every edge when flanking an enemy.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "Whenever you and an ally who also has this feat are flanking the same creature, your flanking bonus on attack rolls increases to +4. In addition, whenever you score a critical hit against the flanked creature, it provokes an attack of opportunity from your ally.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Advanced Player's Guide"
+  },
+  {
+    "id": "paired-opportunists",
+    "name": "Paired Opportunists",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "",
+    "prerequisiteFeats": [],
+    "summary": "You know how to make an enemy pay for lax defenses.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "Whenever you are adjacent to an ally who also has this feat, you receive a +4 circumstance bonus on attacks of opportunity against creatures that you both threaten. Enemies that provoke attacks of opportunity from your ally also provoke attacks of opportunity from you so long as you threaten them (even if the situation or an ability would normally deny you the attack of opportunity). This does not allow you to take more than one attack of opportunity against a creature for a given action.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Advanced Player's Guide"
+  },
+  {
+    "id": "precise-strike",
+    "name": "Precise Strike",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Dex 13, base attack bonus +1.",
+    "prerequisiteFeats": [],
+    "summary": "You are skilled at striking where it counts, as long as an ally distracts your foe.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "Whenever you and an ally who also has this feat are flanking the same the creature, you deal an additional 1d6 points of precision damage with each successful melee attack. This bonus damage stacks with other sources of precision damage, such as sneak attack. This bonus damage is not multiplied on a critical hit.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Advanced Player's Guide"
+  },
+  {
+    "id": "shield-wall",
+    "name": "Shield Wall",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Shield Proficiency.",
+    "prerequisiteFeats": [
+      "shield-proficiency"
+    ],
+    "summary": "You form a unified defense with those around you.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "Whenever you are wielding a shield and are adjacent to an ally wielding a shield who also has this feat, the AC bonus from your shield increases, depending on the shield wielded by your ally. If your ally is wielding a buckler or a light shield, your shield bonus increases by +1. If your ally is wielding a heavy shield or a tower shield, your shield bonus increases by +2. You keep these bonuses even if your ally loses his shield bonus due to making a shield bash attack. If an adjacent ally with this feat uses a tower shield to grant total cover, you also benefit if an attack targeting you passes through the edge of the shield (Core Rulebook 153).",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Advanced Player's Guide"
+  },
+  {
+    "id": "shielded-caster",
+    "name": "Shielded Caster",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "",
+    "prerequisiteFeats": [],
+    "summary": "Your allies cover you while you cast complicated spells.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "Whenever you are adjacent to an ally who also has this feat, you receive a +4 competence bonus on concentration checks. If your ally is wielding a buckler or a light shield, this bonus increases by +1. If your ally is wielding a heavy shield or a tower shield, this bonus increases by +2. Finally, if an enemy threatening you and your ally has the Disruptive feat, or another ability that increases the DC of concentration checks, the amount of the increase is halved.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Advanced Player's Guide"
+  },
+  {
+    "id": "swap-places",
+    "name": "Swap Places",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "",
+    "prerequisiteFeats": [],
+    "summary": "You are skilled at changing places with your ally during a chaotic melee.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "Whenever you are adjacent to an ally who also has this feat, you can move into your ally's square as part of normal movement. At the same time, your ally moves into your previous space as an immediate action. Both you and your ally must be willing and able to move to take advantage of this feat. Your ally must be the same size as you to utilize this feat. Your ally does not provoke an attack of opportunity from this movement, but you provoke as normal. This movement does not count against your ally's movement on his next turn.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Advanced Player's Guide"
+  },
+  {
+    "id": "back-to-back",
+    "name": "Back to Back",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Perception 3 ranks.",
+    "prerequisiteFeats": [],
+    "summary": "Your ally's eyes are your own, and yours are his.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "While you are flanked and adjacent to an ally with this feat, you receive a +2 circumstance bonus to AC against attacks from opponents flanking you.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Ultimate Combat"
+  },
+  {
+    "id": "broken-wing-gambit",
+    "name": "Broken Wing Gambit",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Bluff 5 ranks.",
+    "prerequisiteFeats": [],
+    "summary": "You feign weakness, making yourself a tempting and distracting target.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "Whenever you make a melee attack and hit your opponent, you can use a free action to grant that opponent a +2 bonus on attack and damage rolls against you until the end of your next turn or until your opponent attacks you, whichever happens first. If that opponent attacks you with this bonus, it provokes attacks of opportunity from your allies who have this feat.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Ultimate Combat"
+  },
+  {
+    "id": "cavalry-formation",
+    "name": "Cavalry Formation",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Mounted Combat.",
+    "prerequisiteFeats": [
+      "mounted-combat"
+    ],
+    "summary": "You are skilled at riding in close formation with your mounted allies without impeding your effectiveness on the battlefield.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "You and your mount can overlap the space of mounts whose riders have this feat, although no more than two creatures can share any one square. Further, you can charge through a space containing an allied mount if that mount's rider has this feat, although the space from which you make your charge attack must comply with this feat's other benefit or be unoccupied.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Ultimate Combat"
+  },
+  {
+    "id": "combat-medic",
+    "name": "Combat Medic",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Heal 5 ranks.",
+    "prerequisiteFeats": [],
+    "summary": "You know the urgency of treating wounds in the heat of battle, applying first aid to your allies with such speed that you assure no one gets left behind.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "Whenever you use Heal to provide first aid, treat caltrop wounds, or treat poison on an ally who also has this feat, you provoke no attacks of opportunity, and can take 10 on the check. Unlike with other teamwork feats, allies that are paralyzed, stunned, unconscious, or cannot otherwise act still count for the purposes of this feet.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Ultimate Combat"
+  },
+  {
+    "id": "coordinated-charge",
+    "name": "Coordinated Charge",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "You have at least two other teamwork feats, base attack bonus +10.",
+    "prerequisiteFeats": [],
+    "summary": "You are an expert at leading your allies into the fray.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "When an ally with this feat charges a creature that is no further away from you than your speed, you can, as an immediate action, charge that creature. You must be able to follow all of the normal charge rules.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Ultimate Combat"
+  },
+  {
+    "id": "enfilading-fire",
+    "name": "Enfilading Fire",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Point-Blank Shot, Precise Shot, one other teamwork feat.",
+    "prerequisiteFeats": [
+      "point-blank-shot",
+      "precise-shot"
+    ],
+    "summary": "Your ranged attacks take advantage of the flanking maneuvers of allies.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "You receive a +2 bonus on ranged attacks made against a foe flanked by 1 or more allies with this feat.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Ultimate Combat"
+  },
+  {
+    "id": "escape-route",
+    "name": "Escape Route",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "",
+    "prerequisiteFeats": [],
+    "summary": "You have trained to watch your allies' backs, covering them as they make tactical withdraws.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "Allies do not provoke attacks of opportunity from enemies for moving through your threatened area or within your space.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "Removed the teamwork requirement. Expanded the benefit to protect allies moving through your entire threatened area rather than only squares adjacent to you or your space.",
+    "source": "Ultimate Combat"
+  },
+  {
+    "id": "feint-partner",
+    "name": "Feint Partner",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Bluff 1 rank.",
+    "prerequisiteFeats": [],
+    "summary": "A little diversion is all you need to slip through your foe's defenses.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "Whenever an ally who also has this feat successfully feints an opponent, that opponent also loses his Dexterity bonus to AC against the next attack you make against him before the end of the feinting ally's next turn.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Ultimate Combat"
+  },
+  {
+    "id": "improved-back-to-back",
+    "name": "Improved Back to Back",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Back to Back, Perception 5 ranks.",
+    "prerequisiteFeats": [
+      "back-to-back"
+    ],
+    "summary": "After much practice, you and an ally have become adept at fighting in close proximity to one another.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "While you are adjacent to an ally who is flanked and also has this feat, you can spend a swift action to gain a +2 bonus to AC against all flankers until the start of your next turn.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Ultimate Combat"
+  },
+  {
+    "id": "improved-feint-partner",
+    "name": "Improved Feint Partner",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Bluff 1 rank, Combat Reflexes, Feint Partner, base attack bonus +6.",
+    "prerequisiteFeats": [
+      "combat-reflexes",
+      "feint-partner"
+    ],
+    "summary": "Knowledge of your companions' tricks and techniques allow you to take even greater advantage of your allies' feints.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "Whenever an ally who also has this feat successfully feints against an opponent, that opponent provokes an attack of opportunity from you.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Ultimate Combat"
+  },
+  {
+    "id": "pack-attack",
+    "name": "Pack Attack",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Base attack bonus +1.",
+    "prerequisiteFeats": [],
+    "summary": "You are skilled at surrounding your enemies.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "When you are adjacent to an ally with this feat, the first time you melee attack an opponent, you can spend an immediate action to take a 5-foot step, even if you have otherwise moved this round.",
+    "normal": "You can take a 5-foot step only if you have not otherwise moved in a round.",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Ultimate Combat"
+  },
+  {
+    "id": "seize-the-moment",
+    "name": "Seize the Moment",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Combat Reflexes, Improved Critical.",
+    "prerequisiteFeats": [
+      "combat-reflexes",
+      "improved-critical"
+    ],
+    "summary": "You and your allies are poised to pounce whenever one of you scores a telling blow.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "When an ally who also has this feat confirms a critical hit against an opponent that you also threaten, you can make an attack of opportunity against that opponent.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Ultimate Combat"
+  },
+  {
+    "id": "shake-it-off",
+    "name": "Shake It Off",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "",
+    "prerequisiteFeats": [],
+    "summary": "You support your allies and help them recover from crippling effects.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "When you are adjacent to one or more allies who also have this feat, you gain a +1 bonus on saving throws per such ally (maximum +4).",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Ultimate Combat"
+  },
+  {
+    "id": "stealth-synergy",
+    "name": "Stealth Synergy",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "",
+    "prerequisiteFeats": [],
+    "summary": "Working closely with an ally, you are able to move like twin shadows.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "While you can see one or more allies who also have this feat, whenever you and your allies make a Stealth check, you all take the highest roll and add all your modifiers to Stealth.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Ultimate Combat"
+  },
+  {
+    "id": "tandem-trip",
+    "name": "Tandem Trip",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "",
+    "prerequisiteFeats": [],
+    "summary": "You know how to work together to trip your foes.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "Whenever you attempt a trip combat maneuver against an enemy threatened by an ally with this feat, you roll twice and take the better result.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Ultimate Combat"
+  },
+  {
+    "id": "target-of-opportunity",
+    "name": "Target of Opportunity",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Point-Blank Shot, base attack bonus +6.",
+    "prerequisiteFeats": [
+      "point-blank-shot"
+    ],
+    "summary": "You and your allies pelt your enemies with a deadly barrage of missiles.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "When an ally who also has this feat makes a ranged attack and hits an opponent within 30 feet of you, you can spend an immediate action to make a single ranged attack against that opponent. Your ranged weapon must be in hand, loaded, and ready to be fired or thrown for you to make the ranged attack.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Ultimate Combat"
+  },
+  {
+    "id": "team-pickpocketing",
+    "name": "Team Pickpocketing",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Bluff 1 rank, Sleight of Hand 1 rank.",
+    "prerequisiteFeats": [],
+    "summary": "You distract a mark with friendly conversation while your partner robs the victim blind.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "Whenever an ally with this feat succeeds a Bluff check to feint an opponent, if you are adjacent to that creature, you can spend an immediate action to make a Sleight of Hand check to pickpocket that opponent and gain a +4 bonus on that attempt.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Ultimate Combat"
+  },
+  {
+    "id": "ensemble",
+    "name": "Ensemble",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Perform 5 ranks",
+    "prerequisiteFeats": [],
+    "summary": "You can create an ensemble of skilled and amateur performers to aid you in your performance.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "When you are performing, allies within 20 feet who also have this feat can aid you with your Perform checks (including those made as part of bardic performance) as if they were aiding another as an immediate action. The allies make their aid another rolls before you make your check. No more than four allies can grant you a bonus with aid another. Allies aiding you do not need to use the same category of the Perform skill that you are using in order to aid you.",
+    "normal": "",
+    "special": "If you possess one or more levels of the bard class, you can choose any one ally within 20 feet to be part of the ensemble. The ally is considered to have the ensemble teamwork feat for the purposes of aiding your performance.",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Ultimate Magic"
+  },
+  {
+    "id": "horde-charge",
+    "name": "Horde Charge",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Base attack bonus +1, half-orc or orc.",
+    "prerequisiteFeats": [],
+    "summary": "When you charge with an ally, you are more deadly.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "When charging during the same round as an ally with this feat, you gain a +2 bonus on attack and damage rolls in addition to the normal bonus for charging. If you can make multiple attacks on a charge, this bonus only applies to the first attack.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Advanced Race Guide"
+  },
+  {
+    "id": "lastwall-phalanx",
+    "name": "Lastwall Phalanx",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Base attack bonus +3, good alignment.",
+    "prerequisiteFeats": [],
+    "summary": "When battling the terrifying hordes of Belkzen, you find strength in your shield brothers and sisters.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "You gain a sacred bonus to your AC against the attacks of evil creatures and a sacred bonus to saves against the spells and abilities of evil creatures equal to the number of adjacent allies who also have this feat.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Champions Of Purity"
+  },
+  {
+    "id": "lastwallphalanx",
+    "name": "LastwallPhalanx",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Base attack bonus +3, good alignment.",
+    "prerequisiteFeats": [],
+    "summary": "When battling the terrifying hordes of Belkzen, you find strength in your shield brothers and sisters.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "You gain a sacred bonus to your AC against the attacks of evil creatures and a sacred bonus to saves against the spells and abilities of evil creatures equal to the number of adjacent allies who also have this feat.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Champions Of Purity"
+  },
+  {
+    "id": "focusing-blow",
+    "name": "Focusing Blow",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Hobgoblin Discipline, hobgoblin.",
+    "prerequisiteFeats": [
+      "hobgoblin-discipline"
+    ],
+    "summary": "You and your allies work together to shake off mental effects.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "An ally who also has this feat can deal damage to you in order to break an ongoing mind-affecting effect that allows a saving throw. The ally must cause at least 5 points of damage to you with an attack, spell, or other ability. You then reroll your saving throw, with a +1 bonus for every 5 additional points of damage the attack caused. If your save is successful, the mind-affecting effect ends. Only damage actually dealt counts for purposes of this feat; nonlethal damage and damage reduced or eliminated by damage reduction, resistances, and so on does not qualify.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Advanced Race Guide"
+  },
+  {
+    "id": "circling-offense",
+    "name": "Circling Offense",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Dodge, Mobility, base attack bonus +3.",
+    "prerequisiteFeats": [
+      "dodge",
+      "mobility"
+    ],
+    "summary": "You are skilled at approaching large foes with an ally in a way that makes it difficult for your foes to find an advantage against you or your ally.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "You receive a +1 dodge bonus to your Armor Class against attacks of opportunity provoked by moving through a creature's reach, provided the creature is of a larger size category than you and provided at least one other ally with Circling Offense is within the creature's reach. If a creature that you're receiving this dodge bonus against attacks you and misses with the attack, it provokes attacks of opportunity from any of your allies who possess Circling Offense.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Rival Guide"
+  },
+  {
+    "id": "topple-foe",
+    "name": "Topple Foe",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Combat Expertise, Improved Trip.",
+    "prerequisiteFeats": [
+      "combat-expertise",
+      "improved-trip"
+    ],
+    "summary": "You and your allies can work together to trip larger foes.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "If you attempt to trip a foe that is larger than you, you gain a +1 bonus on your CMB check to trip the foe as long as an ally with Topple Foe is flanking the foe with you. If multiple allies with Topple Foe are flanking the foe with you, you gain an additional +2 bonus on your CMD check for each additional ally that's flanking the target. The bonuses granted by this feat stack with those granted by Improved Trip and Greater Trip. Each time you attempt to trip the same foe in consecutive rounds, the bonus granted to your trip attempt increases by +1 per ally, to a maximum bonus of +4 per flanking ally on the 4th round of consecutive trip attempts.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Rival Guide"
+  },
+  {
+    "id": "amplified-rage",
+    "name": "Amplified Rage",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Half-orc or orc, rage class feature.",
+    "prerequisiteFeats": [],
+    "summary": "When adjacent to other raging allies, your rages become even more powerful.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "Whenever you are raging and adjacent to a raging ally who also has this feat or flanking the same opponent as a raging ally with this feat, your morale bonuses to Strength and Constitution increase by +4. This feat does not stack with itself (you only gain this bonus from one qualifying ally, regardless of how many are adjacent to you).",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Orcs Of Golarion"
+  },
+  {
+    "id": "brutal-grappler",
+    "name": "Brutal Grappler",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Half-orc or orc.",
+    "prerequisiteFeats": [],
+    "summary": "When helping an ally grapple, you can damage the target.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "When you and an ally with this feat have grappled the same creature, you may attempt to damage the opponent on your turn (whether you were the one who first initiated the grapple or were assisting your ally in doing so). You and the ally are treated as aiding each other in the grapple (+2 bonus on your grapple combat maneuver) as long as you both decide to maintain the grapple.",
+    "normal": "When multiple creatures grapple one target, the creature that first initiates the grapple is the only one that makes a check to damage a grappled opponent, with a +2 bonus for each creature that assists the grapple using the Aid Another action.",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Orcs Of Golarion"
+  },
+  {
+    "id": "tribe-mentality",
+    "name": "Tribe Mentality",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "",
+    "prerequisiteFeats": [],
+    "summary": "You and your tribemates grant each other mental strength.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "When you're simultaneously subject to the same enchantment (compulsion) or [emotion] effect as another ally with this feat, you both roll saves but can use either result.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Kobolds Of Golarion"
+  },
+  {
+    "id": "wall-offlesh",
+    "name": "Wall Offlesh",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Small size or smaller.",
+    "prerequisiteFeats": [],
+    "summary": "You swarm with your allies, becoming a wall of creatures.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "When adjacent to an ally with this feat, you're considered one size category larger for determining CMD and the way combat maneuvers and abilities affect you.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Kobolds Of Golarion"
+  },
+  {
+    "id": "courage-in-numbers",
+    "name": "Courage In Numbers",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Iron Will.",
+    "prerequisiteFeats": [
+      "iron-will"
+    ],
+    "summary": "Your allies give you courage when you face an enemy as one.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "You gain a +2 morale bonus on saves against fear for every ally within 10 feet who possesses this feat (maximum +8).",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Dragonslayer's Handbook"
+  },
+  {
+    "id": "overwhelm",
+    "name": "Overwhelm",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "",
+    "prerequisiteFeats": [],
+    "summary": "You can overwhelm large foes with sheer numbers.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "You are considered to be flanking an opponent if at least one ally who also has this feat is threatening that opponent and the opponent is at least two size categories larger than the larger of you or your ally, regardless of your actual positioning.",
+    "normal": "You must be positioned opposite an ally to flank an opponent.",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Dragonslayer's Handbook"
+  },
+  {
+    "id": "tandemevasion",
+    "name": "Tandemevasion",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Dex 13, Dodge.",
+    "prerequisiteFeats": [],
+    "summary": "You and your allies help each other evade deadly attacks.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "When adjacent to an ally who also has this feat, you gain evasion against a dragon's breath weapon and tail sweep special attacks. If you already have evasion, you gain improved evasion instead.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Dragonslayer's Handbook"
+  },
+  {
+    "id": "collective-recollection",
+    "name": "Collective Recollection",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "",
+    "prerequisiteFeats": [],
+    "summary": "You and your allies can quickly jog each other's memories to remember essential facts.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "When an ally who also has this feat attempts a trained Knowledge skill check while within 30 feet of you, you may attempt an aid another check as a free action to improve that ally's skill check. You must have at least 1 rank in the Knowledge skill to be aided in order to use this feat. If you succeed at the aid another check, you automatically know any information your ally gains from the Knowledge check as if you had rolled the Knowledge check. Whether or not your aid another check is successful, you cannot attempt a Knowledge check to determine the same information as your ally after using this feat.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Pathfinder Society Primer"
+  },
+  {
+    "id": "improved-underhanded-teamwork",
+    "name": "Improved Underhanded Teamwork",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Combat Expertise, Improved Dirty Trick, Underhanded Teamwork, base attack bonus +6.",
+    "prerequisiteFeats": [
+      "combat-expertise",
+      "improved-dirty-trick",
+      "underhanded-teamwork"
+    ],
+    "summary": "You and your allies have trained together long enough to know how to exploit an opponent's disadvantage to make her predicament even worse.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "Whenever an ally who also has this feat performs the dirty trick combat maneuver against a foe that you both threaten, you may attempt a dirty trick combat maneuver against the same foe as an immediate action to inf lict a second condition. If the foe uses an action to remove the first condition, it also removes the condition imposed by your immediate action.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Pathfinder Society Primer"
+  },
+  {
+    "id": "underhanded-teamwork",
+    "name": "Underhanded Teamwork",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Combat Expertise, Improved Dirty Trick.",
+    "prerequisiteFeats": [
+      "combat-expertise",
+      "improved-dirty-trick"
+    ],
+    "summary": "You and your allies know how to use coordinated maneuvers to set up an enemy with an unfair disadvantage.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "Whenever an ally who also has this feat performs a dirty trick combat maneuver against a foe you both threaten, you can use an immediate action to increase the inf licted condition's duration by 1 round.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Pathfinder Society Primer"
+  },
+  {
+    "id": "coordinated-distraction",
+    "name": "Coordinated Distraction",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "",
+    "prerequisiteFeats": [],
+    "summary": "When working in tandem, you can make it difficult for foes to use their magical abilities.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "When you and at least one ally with this feat threaten the same enemy, the enemy treats the DC to cast spells defensively as 2 higher for each threatening character with this feat. If you or your allies are incapable of taking an attack of opportunity against the target for any reason, the effects of this feat do not apply.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Demon Hunter's Handbook"
+  },
+  {
+    "id": "punch-through",
+    "name": "Punch Through",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Base attack bonus +6.",
+    "prerequisiteFeats": [],
+    "summary": "You and your allies are adept at bypassing enemy defenses.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "As a full-round action, you may make a single attack against a target. If the attack hits and deals damage to the target, all of your allies with this feat ignore up to 5 points of damage reduction against the same target for 1 round. This feat does not apply to damage reduction without a type (such as DR 10/-).",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Demon Hunter's Handbook"
+  },
+  {
+    "id": "spell-chain",
+    "name": "Spell Chain",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Spell Penetration.",
+    "prerequisiteFeats": [
+      "spell-penetration"
+    ],
+    "summary": "You help your allies bypass your foes' magical defenses.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "Whenever you make a successful caster level check to overcome a target's spell resistance, the next ally who also has this feat that attempts to overcome the same target's spell resistance can roll twice when attempting his own caster level check, taking the better result. This benefit must be used within 1 round or else it is lost.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Demon Hunter's Handbook"
+  },
+  {
+    "id": "ferocious-loyalty",
+    "name": "Ferocious Loyalty",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "",
+    "prerequisiteFeats": [],
+    "summary": "You have a powerful sense of responsibility for your allies.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "You gain a +1 morale bonus on attack rolls against any foe that currently threatens an ally who also has this feat. Whenever an ally with this feat is rendered helpless or killed within 30 feet of you, you gain a +2 morale bonus on attack rolls for 1 minute or until the foe responsible is rendered helpless or killed, whichever comes first.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Blood Of The Moon"
+  },
+  {
+    "id": "swarm-scatter",
+    "name": "Swarm Scatter",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "",
+    "prerequisiteFeats": [],
+    "summary": "You have studied the habits of swarming rats for defensive tactics.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "For each ally who has this feat and is adjacent to you, you gain a +1 circumstance bonus to AC. As long as you have this bonus, you are immune to the swarm attack and distraction ability of rat swarms.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Blood Of The Moon"
+  },
+  {
+    "id": "swarm-strike",
+    "name": "Swarm Strike",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "",
+    "prerequisiteFeats": [],
+    "summary": "You and your allies have trained to overwhelm foes like a swarm of rodents.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "Whenever a foe provokes an attack of opportunity from you, you gain a +1 bonus on your attack roll, plus an additional +1 bonus for each ally who also has this feat and currently threatens that foe.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Blood Of The Moon"
+  },
+  {
+    "id": "extend-the-bulwark",
+    "name": "Extend The Bulwark",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "",
+    "prerequisiteFeats": [],
+    "summary": "You can bolster a trained ally's defenses by interposing your own armored body.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "If you are wearing medium or heavy armor and are adjacent to an ally who also has this feat, as a free action, you may give your ally a circumstance bonus to her AC equal to half the armor bonus provided by your armor. This bonus lasts for 1 round. During this round, you gain no bonus to your AC from your armor.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "Magical Marketplace"
+  },
+  {
+    "id": "out-of-the-sun",
+    "name": "Out Of The Sun",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Bluff 3 ranks, Stealth 3 ranks.",
+    "prerequisiteFeats": [],
+    "summary": "Your allies use the sun's glare to their advantage.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "When you hit with a melee attack, you can attempt a Bluff check as a move action to feint. You do not gain the benefits of this feint; instead, if your Bluff check is successful, an ally with this feat who is adjacent to you or your opponent gains the benefits, so that her next melee attack against that opponent does not allow him to use his Dexterity bonus to AC (if any). This attack must be made on or before your ally's next turn. You gain a +2 circumstance bonus on your Bluff check in bright light. This bonus increases to +4 in natural sunlight. You cannot use this feat in dim light or darkness.",
+    "normal": "",
+    "special": "If you have the Improved Feint feat, you can feint with Out of the Sun as a swift action after you hit with a melee attack.",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "People Of The Sands"
+  },
+  {
+    "id": "thuvian-grenadier",
+    "name": "Thuvian Grenadier",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "Precise Shot or Throw Anything.",
+    "prerequisiteFeats": [
+      "precise-shot-or-throw-anything"
+    ],
+    "summary": "Training with alchemically inclined allies helps you avoid friendly fire.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "Whenever you hit a creature with a splash weapon, you may choose to exclude one creature within the weapon's splash area from taking splash damage. If a creature within the splash area also has this feat, it automatically ignores splash damage from your splash weapons on a successful hit. In addition, if you miss with a splash weapon and the errant weapon lands in a square occupied or adjacent to an ally with this feat, your ally can attempt a DC 20 Ref lex save. If the ally succeeds, he is able to catch the weapon. If your ally also has the Snatch Arrows feat, he can toss the splash weapon back to you as an immediate action.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "People Of The Sands"
+  },
+  {
+    "id": "undermine",
+    "name": "Undermine",
+    "category": "Combat Feats",
+    "featTypes": [
+      "Teamwork"
+    ],
+    "prerequisites": "",
+    "prerequisiteFeats": [],
+    "summary": "You and your allies take advantage of shifting terrain to unbalance enemies.",
+    "goal": "",
+    "completionBenefit": "",
+    "benefit": "When you use a combat maneuver to move a creature into or through a square adjacent to an ally with this feat, your opponent treats all squares adjacent to that ally as difficult terrain during his next turn. In addition, the DC of any of your opponent's Acrobatics checks in the affected squares increases by 2 for each of your allies with this feat who are adjacent to him.",
+    "normal": "",
+    "special": "",
+    "combatTrick": "",
+    "tables": [],
+    "changes": "",
+    "source": "People Of The Sands"
   },
   {
     "id": "animal-call",
