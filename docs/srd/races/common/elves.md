@@ -1,7 +1,3 @@
-<!-- import React from "react";
-import RacialTraitTable from "@site/src/components/RacialTraitTable";
-import { elfRacialTraits } from "@site/src/data/racial-traits/elf-racials"; -->
-
 # Elves
 
 Elves are a tall, long-lived people, often considered aloof by most other peoples.

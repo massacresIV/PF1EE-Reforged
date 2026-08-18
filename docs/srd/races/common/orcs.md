@@ -1,7 +1,3 @@
-<!-- import React from "react";
-import RacialTraitTable from "@site/src/components/RacialTraitTable";
-import { orcRacialTraits } from "@site/src/data/racial-traits/orc-racials"; -->
-
 # Orcs
 
 ---

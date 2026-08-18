@@ -1,7 +1,3 @@
-<!-- import React from "react";
-<!-- import RacialTraitTable from "@site/src/components/RacialTraitTable";
-import { dhampirRacialTraits } from "@site/src/data/racial-traits/dhampir-racials"; --> -->
-
 # Dhampirs
 
 Dhampirs are the mournful offspring of mortal and vampire—born of flesh, yet forever touched by undeath. Most are conceived in shadow: the result of a vampire’s predation, a profane ritual, or a curse passed through blood. Whether raised in orphanages, by cloistered monks, or in the wild margins of civilization, dhampirs grow up haunted by what they are—and what they are not.
