@@ -36,4 +36,4 @@ When selecting racial traits, you can choose from those available to your race a
 ---
 
 ## Geniekind Racial Traits
-At 1st level, you gain one racial trait, and you gain an additional racial trait every 4 levels thereafter (at 5th, 9th, 13th, and 17th levels). As a Geniekind, you may select from the racial traits available to your base race, as well as those listed below.
+At 1st level, you gain two racial traits. As a Geniekind, you may select from the racial traits available to your base race, as well as those listed below.

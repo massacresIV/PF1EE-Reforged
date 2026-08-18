@@ -60,4 +60,4 @@ Wood Elves gain the following racial traits;
 ---
 
 ## Elf Racial Traits
-At 1st level, you gain one racial trait, and you gain an additional racial trait every 4 levels thereafter (at 5th, 9th, 13th, and 17th levels). As an Elf, you select from among the following racial traits.
+At 1st level, you gain two racial traits. As an Elf, you select from among the following racial traits.

@@ -47,4 +47,4 @@ You select a lineage at 1st level to reflect abilities passed down to you from y
 ---
 
 ## Halfling Racial Traits
-At 1st level, you gain one racial trait, and you gain an additional racial trait every 4 levels thereafter (at 5th, 9th, 13th, and 17th levels). As a Halfling, you select from among the following racial traits.
+At 1st level, you gain two racial traits. As a Halfling, you select from among the following racial traits.

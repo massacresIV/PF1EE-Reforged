@@ -48,4 +48,4 @@ Masters of fire magic, Peri-Blooded feel the dual pull of their peri forebear as
 - **Pyric Call (2 RP):** Peri-Blooded can cast *Pyrotechnics* once per day, using their total character level as caster level. The DC for the spell-like ability is equal to 10 + the spell’s level + the Peri-Blooded’s Charisma modifier.
 
 ## Aasimar Racial Traits
-At 1st level, you gain one racial trait, and you gain an additional racial trait every 4 levels thereafter (at 5th, 9th, 13th, and 17th levels). As an Aasimar, you may select from the racial traits available to your base race, as well as those listed below.
+At 1st level, you gain two racial traits. As an Aasimar, you may select from the racial traits available to your base race, as well as those listed below.
