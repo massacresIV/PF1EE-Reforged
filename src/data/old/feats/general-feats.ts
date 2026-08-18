@@ -198,21 +198,6 @@ This use of your channel energy does not deal damage or provide healing.
 **Benefit:** When damage from an attack or effect would reduce you to 0 or fewer hit points, you can expend one use of channel energy (of a form that would heal you) or fervor (of a form that would heal you) as an immediate action to heal yourself. This healing affects only you, even if the ability would normally affect other creatures.`
 },
 {
-    id: "reckless-fury",
-    name: "Reckless Fury",
-    categories: ["General Feats"],
-    prerequisites: "Con 13, Rage ability",
-    changes: `Ported from Dungeons & Dragons 3.5 Races of Stone Feats.`,
-    markdownContent: `# Reckless Fury
-*You are considered extreme even among other barbaric warriors, and you enter a deeper state of rage than others.*
-
-**Prerequisites:** Con 13, Rage ability.
-
-**Benefit:** Whenever you activate your rage ability, you can choose to enter a Reckless Rage. During a Reckless Rage, the morale bonuses to your Strength and Constitution increases by +2, but you take an additional -2 penalty to your Armor Class. These increases and penalties last until your Reckless Rage ends.
-
-**Special:** If you have the variant rage class feature, you instead increase the bonus to melee attack rolls, melee damage rolls, thrown weapon damage rolls by 1 instead. Furthermore, you gain 1 additional temporary hitpoint per Hit Die. Finally, you take an additional -2 penalty to your Armor Class.`,
-},
-{
     id: "selective-channel",
     name: "Selective Channel",
     categories: ["General Feats"],
@@ -232,7 +217,7 @@ This use of your channel energy does not deal damage or provide healing.
     name: "Steadfast Determination",
     categories: ["General Feats"],
     prerequisites: "Endurance",
-    changes: `Ported from Dungeons & Dragons 3.5 Player Handbook II Feats.`,
+    changes: `Ported from D&D 3.5 - Player Handbook II.`,
     markdownContent: `# Steadfast Determination
 *Your physical durability allows you to shrug off attacks that would cripple a lesser person. Rather than depend on agility or willpower, you use your raw toughness to survive.*
 

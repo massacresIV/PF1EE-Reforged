@@ -204,6 +204,19 @@ When making an attack with an improvised weapon against an armed opponent, you c
 When making an attack using this feat, you can spend a number of stamina points up to the number of dice in your channel energy. For each stamina point you spend in this way, add an additional 1d6 points of positive or negative energy damage to your Channel Smite attack. This damage is also halved if the target succeeds at its Will save against the Channel Smite attack.`
 },
 {
+  id: "combat-patrol",
+  name: "Combat Patrol",
+  categories: ["Combat Feats"],
+  prerequisites: "Base attack bonus +1.",
+  changes: "Lowed BAB prerequisite, and remove Combat Reflexes and Mobility prerequisites. Improved scaling from per 5 to per 4 base attack bonus.",
+  markdownContent: `# Combat Patrol
+*You range across the battlefield, intercepting enemies wherever they move.*
+
+**Prerequisites:** Base attack bonus +1.
+
+**Benefit:** As a full-round action, you may set up a combat patrol, increasing your threatened area increases by 5 feet and an additional 5 feet for every 4 points of your base attack bonus. Until the beginning of your next turn, you may make attacks of opportunity against any creature within this threatened area that provokes attacks of opportunity. You may move as part of these attacks, provided your total movement before your next turn does not exceed your speed. Any movement you make provokes attacks of opportunity as normal.`,
+},
+{
     id: "combat-reflexes",
     name: "Combat Reflexes",
     categories: ["Combat Feats"],
@@ -733,6 +746,21 @@ When making an attack of opportunity, you can spend 5 stamina points to also mak
 **Special:** You can gain Greater Weapon Specialization multiple times. Its effects do not stack. Each time you take the feat, it applies to a new weapon group.`
 },
 {
+  id: "guided-aim",
+  name: "Guided Aim",
+  categories: ["Combat Feats"],
+  prerequisites: "Wis 13",
+  changes: "Ported from D&D 3.5 - Complete Warrior. Renamed from Zen Archery. Removed BAB prerequisite. Now allows Wisdom to replace Dexterity for ranged attack rolls.",
+  markdownContent: `# Guided Aim
+*Your perception guides your aim more than physical coordination.*
+
+**Prerequisites:** Wis 13, base attack bonus +1.
+
+**Benefit:** You may use your Wisdom modifier in place of your Dexterity modifier when making ranged attack rolls, including ranged touch attacks.
+
+**Special:** When determining if you meet the Dexterity prerequisite for a feat that modifies or grants additional ranged attacks, you may use your Wisdom score in place of your Dexterity score.`
+},
+{
     id: "improved-critical",
     name: "Improved Critical",
     categories: ["Combat Feats"],
@@ -815,6 +843,21 @@ When making an attack of opportunity, you can spend 5 stamina points to also mak
 *Your physical might is intimidating to others.*
 
 **Benefit:** Add your Strength modifier to Intimidate skill checks in addition to your Charisma modifier.`
+},
+{
+  id: "intuitive-attack",
+  name: "Intuitive Attack",
+  categories: ["Combat Feats"],
+  prerequisites: "Wis 13, base attack bonus +1.",
+  changes: "Ported from D&D 3.5 - Book of Exalted Deeds. Allows Wisdom to replace Strength on melee attack rolls with simple or natural weapons.",
+  markdownContent: `# Intuitive Attack
+*You fight by insight and faith rather than brute strength.*
+
+**Prerequisites:** Wis 13, base attack bonus +1.
+
+**Benefit:** When making melee attack rolls with a simple weapon sized for you or with a natural weapon, you may use your Wisdom modifier in place of your Strength modifier.
+
+**Special:** When determining if you meet the Strength prerequisite for a feat that modifies or improves melee attacks, you may use your Wisdom score in place of your Strength score.`
 },
 {
     id: "iron-guard",
@@ -912,6 +955,24 @@ When making an attack of opportunity, you can spend 5 stamina points to also mak
 **Prerequisites:** Ride 1 rank.
 
 **Benefit:** Once per round when your mount is hit in combat, you may attempt a Ride check (as an immediate action) to negate the hit. The hit is negated if your Ride check result is greater than the opponent’s attack roll.`
+},
+{
+  id: "muscular-reflexes",
+  name: "Muscular Reflexes",
+  categories: ["Combat Feats"],
+  changes: "Ported from Spheres of Might.",
+  markdownContent: `# Muscular Reflexes
+*You rely on muscle memory and strength to enhance your reflexes.*
+
+**Benefit:** You may make a number of additional attacks of opportunity per round equal to your Strength modifier. With this feat, you may also make attacks of opportunity while flat-footed.
+
+**Normal:** A character without this feat can make only one attack of opportunity per round and cannot make attacks of opportunity while flat-footed.
+
+**Special:** The attacks of opportunity from this feat do not stack with those granted by Combat Reflexes or similar feats. Muscular Reflexes counts as **Combat Reflexes** for the purpose of meeting prerequisites for feats.
+
+When determining if you meet the Dexterity prerequisite for a feat that lists Combat Reflexes as a prerequisite, you may use your Strength score in place of your Dexterity score.
+
+The Muscular Reflexes feat does not allow a rogue to use her opportunist ability more than once per round.`,
 },
 {
     id: "mutual-hatred",

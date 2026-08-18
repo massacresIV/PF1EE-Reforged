@@ -5,7 +5,7 @@ hide_table_of_contents: true
 
 # Fighter
 <figure className="artworkFigure">
-  <img src="/PF1EE/img/artwork/classes/Fighter.png" alt="Fighter Class Artwork" />
+  <img src="/PF1EE-Reforged/img/artwork/classes/Fighter.png" alt="Fighter Class Artwork" />
   <figcaption className="artworkCaption">Art by Wayne Reynolds</figcaption>
 </figure>
 Brave and stalwart, the fighter is a master of all manner of arms and armor.
@@ -25,8 +25,6 @@ The fighter’s class skills are Climb (Str), Craft (Int), Handle Animal (Cha), 
 
 **Skill Ranks per Level:** 2 + Int modifier.
 
-# Class Features
-
 <table class="classTable">
     <thead>
         <tr>
@@ -36,31 +34,35 @@ The fighter’s class skills are Climb (Str), Craft (Int), Handle Animal (Cha), 
             <th><b>Ref Save</b></th>
             <th><b>Will Save</b></th>
             <th><b>Special</b></th>
+            <th><b>Fighter Feats</b></th>
         </tr>
     </thead>
     <tbody>
-        <tr><td>1st</td><td>+1</td><td>+2</td><td>+0</td><td>+0</td><td>Fighter Feat</td></tr>
-        <tr><td>2nd</td><td>+2</td><td>+3</td><td>+0</td><td>+0</td><td>Bravery +1, Fighter Feat</td></tr>
-        <tr><td>3rd</td><td>+3</td><td>+3</td><td>+1</td><td>+1</td><td>Armor Training</td></tr>
-        <tr><td>4th</td><td>+4</td><td>+4</td><td>+1</td><td>+1</td><td>Fighter Feat</td></tr>
-        <tr><td>5th</td><td>+5</td><td>+4</td><td>+1</td><td>+1</td><td>Weapon Training</td></tr>
-        <tr><td>6th</td><td>+6/+1</td><td>+5</td><td>+2</td><td>+2</td><td>Bravery +2, Fighter Feat</td></tr>
-        <tr><td>7th</td><td>+7/+2</td><td>+5</td><td>+2</td><td>+2</td><td>Armor Training</td></tr>
-        <tr><td>8th</td><td>+8/+3</td><td>+6</td><td>+2</td><td>+2</td><td>Fighter Feat</td></tr>
-        <tr><td>9th</td><td>+9/+4</td><td>+6</td><td>+3</td><td>+3</td><td>Weapon Training</td></tr>
-        <tr><td>10th</td><td>+10/+5</td><td>+7</td><td>+3</td><td>+3</td><td>Bravery +3, Fighter Feat</td></tr>
-        <tr><td>11th</td><td>+11/+6/+1</td><td>+7</td><td>+3</td><td>+3</td><td>Armor Training</td></tr>
-        <tr><td>12th</td><td>+12/+7/+2</td><td>+8</td><td>+4</td><td>+4</td><td>Fighter Feat</td></tr>
-        <tr><td>13th</td><td>+13/+8/+3</td><td>+8</td><td>+4</td><td>+4</td><td>Weapon Training</td></tr>
-        <tr><td>14th</td><td>+14/+9/+4</td><td>+9</td><td>+4</td><td>+4</td><td>Bravery +4, Fighter Feat</td></tr>
-        <tr><td>15th</td><td>+15/+10/+5</td><td>+9</td><td>+5</td><td>+5</td><td>Armor Training</td></tr>
-        <tr><td>16th</td><td>+16/+11/+6/+1</td><td>+10</td><td>+5</td><td>+5</td><td>Fighter Feat</td></tr>
-        <tr><td>17th</td><td>+17/+12/+7/+2</td><td>+10</td><td>+5</td><td>+5</td><td>Weapon Training</td></tr>
-        <tr><td>18th</td><td>+18/+13/+8/+3</td><td>+11</td><td>+6</td><td>+6</td><td>Bravery +5, Fighter Feat</td></tr>
-        <tr><td>19th</td><td>+19/+14/+9/+4</td><td>+11</td><td>+6</td><td>+6</td><td>Armor Mastery</td></tr>
-        <tr><td>20th</td><td>+20/+15/+10/+5</td><td>+12</td><td>+6</td><td>+6</td><td>Fighter Feat, Weapon Mastery</td></tr>
+        <tr><td>1st</td><td>+1</td><td>+2</td><td>+0</td><td>+0</td><td>Fighter Feats</td><td>1</td></tr>
+        <tr><td>2nd</td><td>+2</td><td>+3</td><td>+0</td><td>+0</td><td>Bravery +1</td><td>2</td></tr>
+        <tr><td>3rd</td><td>+3</td><td>+3</td><td>+1</td><td>+1</td><td>Armor Training</td><td>2</td></tr>
+        <tr><td>4th</td><td>+4</td><td>+4</td><td>+1</td><td>+1</td><td class="dash-cell">—</td><td>3</td></tr>
+        <tr><td>5th</td><td>+5</td><td>+4</td><td>+1</td><td>+1</td><td>Weapon Training</td><td>3</td></tr>
+        <tr><td>6th</td><td>+6/+1</td><td>+5</td><td>+2</td><td>+2</td><td>Bravery +2</td><td>4</td></tr>
+        <tr><td>7th</td><td>+7/+2</td><td>+5</td><td>+2</td><td>+2</td><td>Armor Training</td><td>4</td></tr>
+        <tr><td>8th</td><td>+8/+3</td><td>+6</td><td>+2</td><td>+2</td><td class="dash-cell">—</td><td>5</td></tr>
+        <tr><td>9th</td><td>+9/+4</td><td>+6</td><td>+3</td><td>+3</td><td>Weapon Training</td><td>5</td></tr>
+        <tr><td>10th</td><td>+10/+5</td><td>+7</td><td>+3</td><td>+3</td><td>Bravery +3</td><td>6</td></tr>
+        <tr><td>11th</td><td>+11/+6/+1</td><td>+7</td><td>+3</td><td>+3</td><td>Armor Training</td><td>6</td></tr>
+        <tr><td>12th</td><td>+12/+7/+2</td><td>+8</td><td>+4</td><td>+4</td><td class="dash-cell">—</td><td>7</td></tr>
+        <tr><td>13th</td><td>+13/+8/+3</td><td>+8</td><td>+4</td><td>+4</td><td>Weapon Training</td><td>7</td></tr>
+        <tr><td>14th</td><td>+14/+9/+4</td><td>+9</td><td>+4</td><td>+4</td><td>Bravery +4</td><td>8</td></tr>
+        <tr><td>15th</td><td>+15/+10/+5</td><td>+9</td><td>+5</td><td>+5</td><td>Armor Training</td><td>8</td></tr>
+        <tr><td>16th</td><td>+16/+11/+6/+1</td><td>+10</td><td>+5</td><td>+5</td><td class="dash-cell">—</td><td>9</td></tr>
+        <tr><td>17th</td><td>+17/+12/+7/+2</td><td>+10</td><td>+5</td><td>+5</td><td>Weapon Training</td><td>9</td></tr>
+        <tr><td>18th</td><td>+18/+13/+8/+3</td><td>+11</td><td>+6</td><td>+6</td><td>Bravery +5</td><td>10</td></tr>
+        <tr><td>19th</td><td>+19/+14/+9/+4</td><td>+11</td><td>+6</td><td>+6</td><td>Armor Mastery</td><td>10</td></tr>
+        <tr><td>20th</td><td>+20/+15/+10/+5</td><td>+12</td><td>+6</td><td>+6</td><td>Weapon Mastery</td><td>11</td></tr>
     </tbody>
 </table>
+
+# Class Features
+All of the following are class features of the Fighter.
 
 ## Weapon and Armor Proficiency
 A fighter is proficient with all simple and martial weapons and with all armor (heavy, light, and medium) and shields (including tower shields).

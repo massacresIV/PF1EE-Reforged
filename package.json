@@ -17,6 +17,9 @@
   "dependencies": {
     "@mdx-js/react": "^3.0.0",
     "clsx": "^2.0.0",
+    "csv-parse": "^6.1.0",
+    "fs": "^0.0.1-security",
+    "path": "^0.12.7",
     "prism-react-renderer": "^2.3.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
@@ -56,5 +59,21 @@
   },
   "engines": {
     "node": ">=18.0"
-  }
+  },
+  "description": "This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/massacresIV/PF1EE-Reforged.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/massacresIV/PF1EE-Reforged/issues"
+  },
+  "homepage": "https://github.com/massacresIV/PF1EE-Reforged#readme"
 }
