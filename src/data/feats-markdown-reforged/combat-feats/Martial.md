@@ -381,6 +381,19 @@ Choose one type of exotic weapon, such as the spiked chain or whip. You understa
 
 ---
 
+## Extreme Mood Swings
+
+**Primary Category:** Combat
+
+### Summary
+Your emotions sometimes get the better of you.
+
+**Benefit:** Increase each morale bonus you receive by 1. You take a −1 penalty on saves against emotion and fear effects. When you are drunk (or worse), this penalty doubles, but you increase each morale bonus you receive by 2 instead.
+
+**Source:** Inner Sea Taverns
+
+---
+
 ## Far Shot
 
 **Primary Category:** Combat
@@ -3510,6 +3523,23 @@ You repeatedly strike the same location, causing increasing amounts of damage.
 
 ---
 
+## Hardy Liver
+
+**Primary Category:** Combat
+
+### Summary
+You can hold your liquor and poisons better than most.
+
+**Prerequisites:** Great Fortitude.
+
+**Prerequisite Feats:** great-fortitude
+
+**Benefit:** You gain a +2 bonus on Fortitude saving throws against ingested poisons. You take no penalties when you are tipsy, and the penalties for being drunk or soused are halved for you.
+
+**Source:** Inner Sea Taverns
+
+---
+
 ## Haunted Gnome
 
 **Primary Category:** Combat
@@ -3560,6 +3590,19 @@ You blend horsemanship skills from disparate traditions into a seamless mounted 
 **Normal:** You use your cavalier level to determine your effective druid level for determining the powers and abilities of your mount.
 
 **Source:** Ultimate Combat
+
+---
+
+## Implacable
+
+**Primary Category:** Combat
+
+### Summary
+You aren’t easily fazed, especially when you’ve been drinking.
+
+**Benefit:** You gain a +2 bonus on saving throws against pain effects. When you are drunk or soused, you gain DR 5/piercing or slashing.
+
+**Source:** Inner Sea Taverns
 
 ---
 
