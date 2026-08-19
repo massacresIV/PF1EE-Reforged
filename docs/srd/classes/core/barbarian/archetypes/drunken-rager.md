@@ -18,3 +18,27 @@ Reworked to use the inebriation system. Drunken Rage points now persist until sp
 At 2nd level, as long as she has at least 1 drunken rage point, a drunken rager gains evasion, as the rogue class feature of the same name.
 
 <u>This ability replaces uncanny dodge.</u>
+
+## Tolerance (Ex)
+At 3rd level, as long as she has at least 1 drunken rage point, a drunken rager gains a +1 bonus on saves against effects that would nauseate, poison, or sicken her. In addition, she gains a +1 bonus on saves against alcohol addiction and other ill effects of consuming alcohol, such as passing out from excessive drinking or suffering a hangover, regardless of whether she has any drunken rage points. These bonuses increase by 1 at 6th level and every 3 levels thereafter.
+
+<u>This ability replaces danger sense.</u>
+
+:::info[Changes]
+Now always provides bonus against alcohol addiction and other ill effects of excessive drinking, and expanded to cover passing out and hangovers.
+:::
+
+
+## Improved Staggering Evasion (Ex)
+At 5th level, as long as she has at least 2 drunken rage points, a drunken rager gains improved evasion, as the rogue advanced talent of the same name.
+
+<u>This ability replaces improved uncanny dodge.</u>
+
+## Drunken Swing (Ex)
+At 12th level, whenever a drunken rager confirms a critical hit with a melee attack, she deals additional damage equal to the number of drunken rage points she currently has.
+
+<u>This ability replaces the rage power gained at 12th level.</u>
+
+:::info[Changes]
+Removed previous feature of spending a drunken rage point to improve the crit threat on her weapon for a single melee attack.
+:::
